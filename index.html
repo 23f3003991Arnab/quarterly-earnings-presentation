@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 2024 Financial Earnings Report</title>
+    
+    <!-- RevealJS CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/theme/black.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/plugin/highlight/monokai.min.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            <!-- Title Slide -->
+            <section>
+                <h1>Q3 2024 Earnings Report</h1>
+                <h3>Financial Performance Overview</h3>
+                <p class="email">23f3003991@ds.study.iitm.ac.in</p>
+                <aside class="notes">
+                    Welcome stakeholders. This presentation covers our strong Q3 2024 performance with key metrics and strategic insights.
+                </aside>
+            </section>
+
+            <!-- Executive Summary (Markdown Slide) -->
+            <section data-markdown>
+                <textarea data-template>
+                    ## Executive Summary
+
+                    ### Key Highlights
+                    - **Revenue**: $125M (+15% YoY)
+                    - **Net Profit**: $28M (+22% YoY)
+                    - **EPS**: $2.45 (+18% YoY)
+                    - **Assets Under Management**: $850M
+
+                    ### Strategic Focus
+                    - Digital Transformation
+                    - Client Portfolio Expansion
+                    - Risk Management Optimization
+                </textarea>
+                <aside class="notes">
+                    Highlight our 15% revenue growth and 22% profit increase. Emphasize digital transformation initiatives.
+                </aside>
+            </section>
+
+            <!-- Financial Performance with Fragments -->
+            <section>
+                <h2>Financial Performance</h2>
+                <p class="fragment">Quarterly Revenue: <strong>$125M</strong></p>
+                <p class="fragment">Operating Margin: <strong>24.5%</strong></p>
+                <p class="fragment">Return on Equity: <strong>18.2%</strong></p>
+                <p class="fragment">Customer Growth: <strong>+12.8%</strong></p>
+                <aside class="notes">
+                    Reveal metrics progressively to build narrative. Focus on ROE improvement from 16.1% last quarter.
+                </aside>
+            </section>
+
+            <!-- Financial Formulas -->
+            <section>
+                <h2>Key Financial Formulas</h2>
+                <div class="formulas">
+                    <p>Return on Equity (ROE):</p>
+                    <p>\[ ROE = \frac{\text{Net Income}}{\text{Shareholders' Equity}} \]</p>
+                    
+                    <p class="fragment">Compound Annual Growth Rate (CAGR):</p>
+                    <p class="fragment">\[ CAGR = \left( \frac{EV}{BV} \right)^{\frac{1}{n}} - 1 \]</p>
+                    
+                    <p class="fragment">Net Present Value (NPV):</p>
+                    <p class="fragment">\[ NPV = \sum_{t=1}^{n} \frac{CF_t}{(1 + r)^t} - C_0 \]</p>
+                </div>
+                <aside class="notes">
+                    Explain how we calculate ROE and CAGR. NPV formula important for investment decisions.
+                </aside>
+            </section>
+
+            <!-- Code Sample: Financial Calculation -->
+            <section>
+                <h2>Portfolio Analysis Code</h2>
+                <pre><code class="python" data-trim data-line-numbers="|1-2|4-6|8-10">
+import numpy as np
+import pandas as pd
+
+def calculate_portfolio_metrics(returns, weights):
+    """Calculate portfolio expected return and volatility"""
+    expected_return = np.sum(returns.mean() * weights)
+    portfolio_vol = np.sqrt(weights.T @ returns.cov() @ weights)
+    return expected_return, portfolio_vol
+
+# Example usage
+stock_returns = pd.DataFrame({
+    'Tech': [0.02, 0.03, -0.01, 0.04],
+    'Finance': [0.015, 0.025, 0.01, 0.03]
+})
+weights = np.array([0.6, 0.4])
+                </code></pre>
+                <aside class="notes">
+                    Demonstrate our risk analysis methodology. This Python code powers our portfolio optimization engine.
+                </aside>
+            </section>
+
+            <!-- Risk Analysis -->
+            <section>
+                <h2>Risk Analysis</h2>
+                <ul>
+                    <li class="fragment">Value at Risk (VaR): <strong>2.3%</strong> at 95% confidence</li>
+                    <li class="fragment">Credit Risk Exposure: <strong>$45M</strong></li>
+                    <li class="fragment">Liquidity Coverage Ratio: <strong>125%</strong></li>
+                    <li class="fragment">Stress Test Performance: <strong>All scenarios passed</strong></li>
+                </ul>
+                <aside class="notes">
+                    Our risk metrics show strong capital adequacy and liquidity. Stress tests confirm resilience.
+                </aside>
+            </section>
+
+            <!-- Future Outlook -->
+            <section>
+                <h2>Q4 2024 Outlook</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Metric</th>
+                            <th>Projection</th>
+                            <th>Growth</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="fragment">
+                            <td>Revenue</td>
+                            <td>$135M - $140M</td>
+                            <td>+8-12%</td>
+                        </tr>
+                        <tr class="fragment">
+                            <td>Net Profit</td>
+                            <td>$30M - $32M</td>
+                            <td>+7-14%</td>
+                        </tr>
+                        <tr class="fragment">
+                            <td>EPS</td>
+                            <td>$2.60 - $2.75</td>
+                            <td>+6-12%</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <aside class="notes">
+                    Conservative projections based on current market conditions and pipeline.
+                </aside>
+            </section>
+
+            <!-- Conclusion -->
+            <section>
+                <h2>Conclusion & Next Steps</h2>
+                <ul>
+                    <li class="fragment">Strong Q3 performance across all metrics</li>
+                    <li class="fragment">Continued focus on digital innovation</li>
+                    <li class="fragment">Expansion into new markets in Q4</li>
+                    <li class="fragment">Enhanced client service platforms</li>
+                </ul>
+                <p class="fragment contact">Contact: 23f3003991@ds.study.iitm.ac.in</p>
+                <aside class="notes">
+                    Summarize key achievements. Open floor for questions. Provide contact for follow-up.
+                </aside>
+            </section>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/plugin/markdown/markdown.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/plugin/highlight/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/plugin/math/math.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/plugin/notes/notes.min.js"></script>
+    
+    <script>
+        Reveal.initialize({
+            hash: true,
+            plugins: [ RevealMarkdown, RevealHighlight, RevealMath, RevealNotes ],
+            transition: 'slide',
+            math: {
+                mathjax: 'https://cdn.jsdelivr.net/gh/mathjax/mathjax@2.7.8/MathJax.js',
+                config: 'TeX-AMS_HTML-full'
+            }
+        });
+    </script>
+</body>
+</html>
